@@ -48,7 +48,7 @@
     "@compodoc/compodoc": "^2.0.0",
     "@ngrx/schematics": "^22.0.1",
     "@types/node": "^22.15.0",
-    "dependency-cruiser": "^18.9.0",
+    "dependency-cruiser": "^18.9.1",
     "jsdom": "^29.0.2",
     "json-server": "^0.17.3",
     "typescript": "~6.0.3",
